@@ -1,18 +1,12 @@
 # ESP32 Robot Car
 
-![robot](docs/robot.jpg)
-
 A four-wheel Wi-Fi robot car built for the MEAM 5100 (Design of Mechatronic Systems) final competition at the University of Pennsylvania, 2025, by a team of three. It drives under manual control from a laptop browser, follows walls with ToF sensors, and navigates to field targets with Vive localization.
 
-Project page: [wangcy0928.github.io/posts/car](https://wangcy0928.github.io/posts/car/)
+Project page, with photos and the CAD model: [wangcy0928.github.io/posts/car](https://wangcy0928.github.io/posts/car/)
 
 **My role:** mechanical design and CAD (chassis, decks, attack mechanism) and the control software; I also helped with the wiring and soldering.
 
 ## Hardware (V2)
-
-| CAD model | Front | Bottom |
-|---|---|---|
-| ![CAD](hardware/v2-cad.jpg) | ![front](hardware/v2-front.jpg) | ![bottom](hardware/v2-bottom.jpg) |
 
 - Three plates stacked on standoffs: motors on the bottom plate, motor drivers between the plates, controller and Vive circuits on top.
 - Four DC gear motors with quadrature encoders, skid steering.
