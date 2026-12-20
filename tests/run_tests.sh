@@ -14,6 +14,6 @@ PY
 gen ../firmware/robot_car/robot_car.ino v3.cpp
 for v in v3; do
   echo "===== firmware"; D=""; [ $v = v3 ] && D="-DV3"
-  g++ -std=gnu++17 -w -Istubs $D -DSRC="\"$v.cpp\"" -include Arduino.h harness.cpp -o h_$v
+  g++ -std=gnu++17 -w -Istubs -I../firmware/robot_car $D -DSRC="\"$v.cpp\"" -include Arduino.h harness.cpp -o h_$v
   ./h_$v
 done
