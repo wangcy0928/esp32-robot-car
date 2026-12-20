@@ -1,6 +1,6 @@
 /*
  * Function：
- * Competition firmware with seven reliability fixes, marked [FIX 1]..[FIX 7]. See CHANGES.md.
+ * Competition firmware with seven reliability fixes, marked [FIX 1]..[FIX 7].
  *  - Clockwise (wallFollow)
  *  - Servo_attack (attack)
  *  - PID Speed Control
